@@ -1,0 +1,20 @@
+#include <iostream>
+#include <fstream>  
+
+using namespace std;
+
+int main()
+{
+    ofstream file("cpp_text.txt", ios::out);  
+    if (!file) {
+        cerr << "Error opening file!" << endl;
+        return 1;  
+    }
+
+    file << "welcome to cpp class";
+
+    cout << "file is created" << endl;
+
+    file.close();  
+    return 0;
+}
